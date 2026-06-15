@@ -34,9 +34,7 @@
                 <a href="#gallery" class="hover:text-rose-600">Gallery</a>
                 <a href="#contact" class="hover:text-rose-600">Contact</a>
             </div>
-            <button onclick="showBookingForm()" class="bg-rose-600 text-white px-8 py-3 rounded-full font-semibold flex items-center gap-2">
-                <i class="fas fa-calendar"></i> Book Now
-            </button>
+            <button onclick="showBookingForm()" class="bg-rose-600 text-white px-8 py-3 rounded-full font-semibold">Book Now</button>
         </div>
     </nav>
 
@@ -45,9 +43,7 @@
         <div class="max-w-5xl mx-auto px-6">
             <h1 class="heading text-6xl md:text-7xl font-bold mb-4">Madhu Beauty Salon</h1>
             <p class="text-2xl md:text-3xl mb-10">Enhancing Your Natural Beauty with Care & Elegance</p>
-            <button onclick="showBookingForm()" class="bg-white text-rose-700 px-12 py-5 rounded-3xl text-xl font-semibold hover:shadow-xl">
-                Book Appointment
-            </button>
+            <button onclick="showBookingForm()" class="bg-white text-rose-700 px-12 py-5 rounded-3xl text-xl font-semibold">Book Appointment</button>
         </div>
     </section>
 
@@ -57,9 +53,9 @@
             <div class="grid md:grid-cols-2 gap-12 items-center">
                 <div>
                     <h2 class="heading text-5xl font-bold text-rose-700 mb-6">Welcome to Madhu Beauty Salon</h2>
-                    <p class="text-lg text-gray-600">For over 12 years, we have been providing premium beauty services in Gurugram with experienced staff and hygienic environment.</p>
+                    <p class="text-lg text-gray-600">Premium beauty services in Gurugram with experienced staff and hygienic environment.</p>
                 </div>
-                <img src="images/Screenshot 2026-06-15 130014.png" class="rounded-3xl shadow-2xl" alt="Salon Interior">
+                <img src="images/Screenshot 2026-06-15 130014.png" class="rounded-3xl shadow-2xl" alt="Salon">
             </div>
         </div>
     </section>
@@ -80,72 +76,43 @@
         </div>
     </section>
 
-    <!-- Booking Form Modal -->
+    <!-- Booking Modal -->
     <div id="bookingModal" class="hidden fixed inset-0 bg-black/70 z-[100] flex items-center justify-center">
         <div class="bg-white rounded-3xl p-8 max-w-lg w-full mx-4">
-            <h2 class="heading text-4xl font-bold text-center mb-8 text-rose-700">Book Appointment</h2>
-            
-            <form id="bookingForm" onsubmit="submitBooking(event)" class="space-y-6">
-                <input type="text" id="name" placeholder="Full Name *" required class="w-full p-4 border rounded-2xl focus:outline-none focus:border-rose-400">
-                
-                <input type="tel" id="phone" placeholder="Phone Number *" required class="w-full p-4 border rounded-2xl focus:outline-none focus:border-rose-400">
-                
-                <input type="email" id="email" placeholder="Email Address" class="w-full p-4 border rounded-2xl focus:outline-none focus:border-rose-400">
-                
-                <select id="service" required class="w-full p-4 border rounded-2xl focus:outline-none focus:border-rose-400">
-                    <option value="">Select Service</option>
-                </select>
-                
+            <h2 class="heading text-4xl font-bold text-center mb-8">Book Appointment</h2>
+            <form onsubmit="submitBooking(event)" class="space-y-6">
+                <input type="text" id="name" placeholder="Full Name *" required class="w-full p-4 border rounded-2xl">
+                <input type="tel" id="phone" placeholder="Phone Number *" required class="w-full p-4 border rounded-2xl">
+                <input type="email" id="email" placeholder="Email Address" class="w-full p-4 border rounded-2xl">
+                <select id="service" required class="w-full p-4 border rounded-2xl"></select>
                 <div class="grid grid-cols-2 gap-4">
-                    <input type="date" id="date" required class="w-full p-4 border rounded-2xl focus:outline-none focus:border-rose-400">
-                    <input type="time" id="time" required class="w-full p-4 border rounded-2xl focus:outline-none focus:border-rose-400">
+                    <input type="date" id="date" required class="w-full p-4 border rounded-2xl">
+                    <input type="time" id="time" required class="w-full p-4 border rounded-2xl">
                 </div>
-                
-                <textarea id="message" rows="3" placeholder="Additional Notes (Optional)" class="w-full p-4 border rounded-2xl focus:outline-none focus:border-rose-400"></textarea>
-                
-                <button type="submit" class="w-full bg-rose-600 hover:bg-rose-700 text-white py-5 rounded-3xl text-xl font-semibold">
-                    Submit Booking Request
-                </button>
+                <button type="submit" class="w-full bg-rose-600 text-white py-5 rounded-3xl text-xl font-semibold">Submit Request</button>
             </form>
-            
             <button onclick="hideBookingForm()" class="mt-4 text-gray-500 w-full">Close</button>
         </div>
     </div>
 
     <!-- Contact -->
     <section id="contact" class="py-20">
-        <div class="max-w-6xl mx-auto px-6">
-            <h2 class="heading text-5xl font-bold text-center mb-12">Visit Us</h2>
-            <div class="grid md:grid-cols-2 gap-12">
-                <div>
-                    <p class="text-xl"><i class="fas fa-map-marker-alt text-rose-600"></i> 48/31, S Block, DLF Phase 3, Sector 24, Gurugram, Haryana 122010</p>
-                    <p class="text-xl mt-6"><i class="fas fa-phone text-rose-600"></i> <a href="tel:08826059199">088260 59199</a></p>
-                    <p class="mt-8 text-lg"><strong>Timing:</strong> 10:00 AM - 8:00 PM (All Days)</p>
-                </div>
-                <div>
-                    <button onclick="showBookingForm()" class="w-full bg-rose-600 text-white py-8 rounded-3xl text-2xl font-semibold">Book Appointment</button>
-                </div>
-            </div>
+        <div class="max-w-6xl mx-auto px-6 text-center md:text-left">
+            <h2 class="heading text-5xl font-bold mb-8">Visit Us</h2>
+            <p class="text-xl">48/31, S Block, DLF Phase 3, Sector 24, Gurugram, Haryana 122010</p>
+            <p class="text-xl mt-4">📞 <a href="tel:08826059199" class="hover:underline">088260 59199</a></p>
+            <p class="mt-6">Open Daily: 10:00 AM - 8:00 PM</p>
         </div>
     </section>
 
-    <!-- Floating WhatsApp -->
-    <a href="https://wa.me/918826059199" target="_blank" class="fixed bottom-8 right-8 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center text-4xl shadow-2xl hover:scale-110 transition z-50">
-        <i class="fab fa-whatsapp"></i>
-    </a>
-
     <script>
-        const services = [
-            "Bridal Makeup", "Party Makeup", "Hair Cut & Styling", "Hair Spa",
-            "Facial Treatments", "Mehendi Services", "Nail Art", "Waxing & Threading"
-        ];
+        const servicesList = ["Bridal Makeup","Party Makeup","Hair Cut & Styling","Hair Spa","Facial Treatments","Mehendi Services","Nail Art","Waxing & Threading"];
 
         function renderServices() {
-            document.getElementById("services-grid").innerHTML = services.map(s => `
+            document.getElementById("services-grid").innerHTML = servicesList.map(s => `
                 <div class="service-card bg-white p-8 rounded-3xl shadow text-center">
-                    <div class="text-6xl mb-4">💄</div>
                     <h3 class="font-bold text-2xl">${s}</h3>
-                    <button onclick="showBookingForm()" class="mt-8 w-full py-4 bg-rose-100 hover:bg-rose-200 text-rose-700 rounded-2xl font-medium">Book Now</button>
+                    <button onclick="showBookingForm()" class="mt-6 w-full py-4 bg-rose-100 hover:bg-rose-200 text-rose-700 rounded-2xl">Book Now</button>
                 </div>
             `).join('');
         }
@@ -169,10 +136,8 @@
 
         function showBookingForm() {
             document.getElementById("bookingModal").classList.remove("hidden");
-            // Populate services dropdown
             const select = document.getElementById("service");
-            select.innerHTML = '<option value="">Select Service</option>' + 
-                services.map(s => `<option>${s}</option>`).join('');
+            select.innerHTML = '<option value="">Select Service</option>' + servicesList.map(s => `<option>${s}</option>`).join('');
         }
 
         function hideBookingForm() {
@@ -181,17 +146,12 @@
 
         function submitBooking(e) {
             e.preventDefault();
-            const name = document.getElementById("name").value;
-            
-            alert(`✅ Thank you ${name}!\n\nYour appointment request has been received.\nWe will contact you shortly on your phone number.\n\nMadhu Beauty Salon 🌸`);
-            
-            // Reset form
-            e.target.reset();
+            alert("✅ Thank you! Your booking request has been received.\nWe will contact you soon.");
             hideBookingForm();
+            e.target.reset();
         }
 
-        // Initialize
-        window.onload = function() {
+        window.onload = () => {
             renderServices();
             renderGallery();
         };
